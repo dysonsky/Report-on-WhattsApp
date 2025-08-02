@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Abusive WhatsApp Numbers</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background: #25D366; /* WhatsApp green */
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 2rem 0;
+        }
+        .report-box {
+            background: white;
+            padding: 2rem;
+            margin: 1rem 0;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        button {
+            display: inline-block;
+            background: #25D366;
+            color: white;
+            padding: 0.5rem 1rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem 0;
+            background: #333;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Report Abusive WhatsApp Numbers</h1>
+    </header>
+    <div class="container">
+        <div class="report-box">
+            <h2>How to Report</h2>
+            <p>To report an abusive WhatsApp number, follow these steps:</p>
+            <ol>
+                <li>Open the chat with the abusive number in WhatsApp.</li>
+                <li>Tap the three dots (⋮) > <strong>More</strong> > <strong>Report</strong>.</li>
+                <li>Select the reason (spam, abusive content, etc.).</li>
+                <li>Submit the report.</li>
+            </ol>
+            <p><em>Note: Reports must come from genuine users. WhatsApp does not allow automated reporting.</em></p>
+        </div>
+        <div class="report-box">
+            <h2>Submit a Number for Community Warning</h2>
+            <p>Warning: Do not share false information. Misuse may have legal consequences.</p>
+            <form>
+                <label for="number">Abusive Number (e.g., +1234567890):</label><br>
+                <input type="text" id="number" name="number" required><br><br>
+                <label for="reason">Reason:</label><br>
+                <select id="reason" name="reason">
+                    <option value="spam">Spam</option>
+                    <option value="abuse">Abusive Content</option>
+                    <option value="scam">Scam</option>
+                </select><br><br>
+                <button type="submit">Warn Others (This does not report to WhatsApp directly)</button>
+            </form>
+        </div>
+    </div>
+    <footer>
+        <p>This is a community tool. Always follow WhatsApp's Terms of Service.</p>
+    </footer>
+</body>
+</html>
